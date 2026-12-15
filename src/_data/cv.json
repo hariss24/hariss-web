@@ -8,6 +8,16 @@
   "summary": "Formé en marketing digital, je maîtrise les différents leviers pour valoriser votre présence digitale. Expert en gestion web (CMS, SEO, UX, CRM, code, analytique) et en vulgarisation de sujets techniques, je sais traduire des enjeux métiers en supports de communication impactants.",
   "experience": [
     {
+      "title": "Webmaster e-commerce",
+      "company": "Francofa Eurodis (Cordia)",
+      "contract": "CDI",
+      "location": "",
+      "date": "En poste",
+      "bullets": [
+        "Gestion de sites e-commerce sous CMS."
+      ]
+    },
+    {
       "title": "Projets web & IA",
       "company": "Projets personnels",
       "contract": "",
@@ -86,7 +96,7 @@
     "Expression orale et écrite"
   ],
   "tools": [
-    "CMS & Code (WordPress, Drupal, Shopify, HTML/CSS)",
+    "CMS & Code (PrestaShop, WordPress, Drupal, Shopify, HTML/CSS)",
     "Communication (Jira, Trello, Slack..)",
     "Analytique (GA4, Piano, GSC, Looker)",
     "Design (Figma, Canva, Photoshop)",
@@ -114,7 +124,7 @@
   "customSections": [],
   "customFields": [
     { "label": "Portfolio", "value": "github.com/hariss24" },
-    { "label": "Disponibilité", "value": "Immédiate" }
+    { "label": "Situation", "value": "En poste (CDI)" }
   ],
   "sectionOrder": [
     "summary",
